@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Parctice7_11.29.c">
+    <ClCompile Include="Practice7_11.29.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
