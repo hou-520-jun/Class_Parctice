@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Parctice8_11.29/Parctice8_11.29.vcxproj" Id="63453f87-ce62-43cb-8152-16a5de7affbd" />
+  <Project Path="Parctice9_11.29/Parctice9_11.29.vcxproj" Id="feaa2778-8c3a-467d-b582-c65b08cdf78e" />
+  <Project Path="Practice(2)11_29/Practice(2)11_29.vcxproj" Id="bf066dbc-93f0-4096-af5c-4331f04d4b75" />
+  <Project Path="Practice3_11.29/Practice3_11.29.vcxproj" Id="20f4eabb-ae81-4532-a6d0-4a2bac0cc1a0" />
+  <Project Path="Practice4_11.29/Practice4_11.29.vcxproj" Id="bc0824f0-0448-4eee-86e8-b56029338451" />
+  <Project Path="Practice5_11.29/Practice5_11.29.vcxproj" Id="8132f25c-14eb-47fc-b1c2-40214e7cf0ed" />
+  <Project Path="Practice_11.29/Practice_11.29.vcxproj" Id="5a3dc811-48fb-4730-af88-9d5a9f8446a9" />
+</Solution>
